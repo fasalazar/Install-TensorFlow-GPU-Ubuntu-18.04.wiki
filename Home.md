@@ -2,9 +2,11 @@
 This is a guide to install TF for GPU on Ubuntu 18.04. We will cover all necesary set up steps to start building your own models.
 
 ## Requirements
+
 ### Hardware
 * Computer with Ubuntu 16.04 or later.
 * NVIDIA® GPU card with CUDA® Compute Capability 3.5 or higher.
+
 ### Software 
 * Python 3.4 or later
 * Python pip3
@@ -16,3 +18,30 @@ This is a guide to install TF for GPU on Ubuntu 18.04. We will cover all necesar
 
 ## NVidia and Cuda Installation 
 ### Update your GPU driver
+To add the drivers repository to Ubuntu, run the commands below:
+
+`sudo add-apt-repository ppa:graphics-drivers/ppa`
+
+Now that the PPA is installed, run the commands below to install the current latest drivers for your system (you can check the lastest driver version for your GPU on https://www.nvidia.com/Download/index.aspx, in this case we are going to install NVidia 390):
+
+`sudo apt update`
+
+`sudo apt install nvidia-390`
+
+## Python Dependencies
+If you are using Ubuntu 18.04 you should have installed by default Python 3.6. By the way you can check the dependencies typing the next commands from the terminal. 
+
+`python3 --version`
+
+`pip3 --version`
+
+`virtualenv --version`
+
+If you already have it you can skip this step. Otherwise, type the next commands:
+
+`sudo apt update`
+
+`sudo apt install python3-dev python3-pip`
+
+`sudo pip3 install -U virtualenv`
+
