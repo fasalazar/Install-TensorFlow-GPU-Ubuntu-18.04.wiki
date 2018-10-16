@@ -17,6 +17,8 @@ This is a guide to install TF for GPU on Ubuntu 18.04. We will cover all necesar
 * cuDNN SDK (>= 7.2)
 
 ## NVidia and Cuda Installation 
+**First**, make sure you have disable the UEFI Secure Boot. If you have it enable you should follow this guide before continue:
+**https://wiki.ubuntu.com/UEFI/SecureBoot/DKMS**
 ### Update your GPU driver
 To add the drivers repository to Ubuntu, run the commands below:
 
