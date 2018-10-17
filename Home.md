@@ -30,6 +30,12 @@ Now that the PPA is installed, run the commands below to install the current lat
 
 `sudo apt install nvidia-390`
 
+you can check if the nvidia driver was correctly installed by typing the next command:
+
+`nvidia-settings`
+
+it should display a configuration window to your GPU.
+
 ## Python Dependencies
 If you are using Ubuntu 18.04 you should have installed by default Python 3.6. By the way you can check the dependencies typing the next commands from the terminal. 
 
